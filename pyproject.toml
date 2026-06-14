@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-toxic"
+version = "0.2.3"
+description = "Arabic multi-label toxic content classifier"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  {name = "Faisal Alshargi", email = "alshargi@hotmail.de"}
+]
+keywords = ["arabic", "toxicity", "harassment", "nlp", "text-classification", "content-moderation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Text Processing :: Linguistic"
+]
+dependencies = [
+  "joblib>=1.2",
+  "numpy>=1.23",
+  "scikit-learn>=1.4.0,<1.8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/alshargi/arabic-toxic"
+Repository = "https://github.com/alshargi/arabic-toxic"
+Issues = "https://github.com/alshargi/arabic-toxic/issues"
+
+[tool.setuptools.packages.find]
+include = ["arabic_toxic*"]
+
+[tool.setuptools.package-data]
+arabic_toxic = ["models/*.joblib"]
